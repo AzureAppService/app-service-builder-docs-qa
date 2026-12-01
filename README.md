@@ -9,7 +9,7 @@ The app's system-assigned managed identity can read the Search index and invoke 
 ## Prerequisites
 
 - Git, Node.js 24, npm, Azure CLI with Bicep, and `jq` for the terminal steps.
-- An Azure subscription with access to the [Builder preview](https://builder.appservice.azure.com/docs/) and permission to create resources and assign roles in a dedicated DEV/TEST group. Install the [Builder CLI](https://builder.appservice.azure.com/docs/reference/cli/) for the terminal deployment path.
+- An Azure subscription with access to the [Builder preview](https://builder.appservice.azure.com/docs/) and permission to create resources and assign roles in a dedicated DEV/TEST group. Install the [Builder CLI](https://builder.appservice.azure.com/docs/quickstarts/builder-cli/) for the terminal deployment path.
 - A model that supports Azure OpenAI v1 Chat Completions, JSON mode and temperature control, such as `gpt-4.1-mini`, with pay-as-you-go quota. Model quota and SKU availability vary by region and subscription. The validation subscription rejected OpenAI S0 account creation in West US 2, so the example puts the model account in West US 3 and keeps Builder and Search in West US 2.
 
 ## 1. Get the code and deploy the app
