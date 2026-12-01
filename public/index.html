@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northstar Handbook | Document Q&amp;A</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/ui.js"></script>
+</head>
+<body>
+  <header>
+    <div><img src="/assets/AppServiceBuilder.svg" alt="" width="24" height="24"> App Service Builder</div>
+    <span>CONNECTED SAMPLE</span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">01 / NORTHSTAR FIELD KIT</p>
+      <h1>Ask the handbook.</h1>
+      <p>Get answers about Northstar gear, orders, and returns, backed by passages from a fictional product handbook.</p>
+      <div class="pipeline"><span>Azure AI Search</span><span aria-hidden="true">&rarr;</span><span>Microsoft Foundry</span></div>
+    </section>
+    <section class="panel" aria-labelledby="question-title">
+      <h2 id="question-title">Ask a question</h2>
+      <p id="status" role="status">Checking app configuration…</p>
+      <form hidden>
+        <label class="sr-only" for="question">Handbook question</label>
+        <textarea id="question" maxlength="500" required placeholder="What would you like to know?"></textarea>
+        <div class="controls">
+          <div class="examples" aria-label="Example questions">
+            <button type="button" class="example" data-question="What is the return window for a standard kit?">Returns</button>
+            <button type="button" class="example" data-question="How long does the Beacon Lantern take to charge?">Charging</button>
+            <button type="button" class="example" data-question="When should I recalibrate the Trail Compass?">Compass</button>
+          </div>
+          <button type="submit" class="ask">Ask handbook &rarr;</button>
+        </div>
+      </form>
+    </section>
+    <section id="result" class="panel" aria-live="polite" hidden>
+      <h2>Answer</h2>
+      <p id="answer"></p>
+      <div id="sources" hidden>
+        <h3>Handbook sources</h3>
+        <ol id="citations"></ol>
+      </div>
+    </section>
+  </main>
+  <footer>Synthetic handbook &middot; No account or order details needed</footer>
+</body>
+</html>

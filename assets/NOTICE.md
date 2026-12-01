@@ -1,0 +1,1 @@
+`AppServiceBuilder.svg` is the unchanged [App Service Builder mark from the AI assistant sample](https://github.com/AzureAppService/app-service-builder-ai-agent/blob/main/assets/AppServiceBuilder.svg). Microsoft retains its trademark rights.

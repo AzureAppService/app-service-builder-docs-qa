@@ -1,0 +1,34 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.6 system-ui, sans-serif;
+  color: #172733;
+  background: #edf4f2;
+  --accent: #006852;
+  --border: #a8c9c1;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+header, footer { padding: .8rem clamp(1rem, 5vw, 4rem); }
+header { display: flex; justify-content: space-between; gap: .75rem; align-items: center; border-bottom: 1px solid var(--border); }
+header div { display: flex; align-items: center; gap: .6rem; font-weight: 650; }
+header span, .eyebrow { font-size: .73rem; font-weight: 750; letter-spacing: .14em; color: var(--accent); }
+main { width: min(100% - 2rem, 53rem); margin: clamp(2rem, 6vw, 4rem) auto; }
+.intro { margin-bottom: 1.75rem; }
+h1 { margin: 0; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1; letter-spacing: -.075em; }
+.intro > p:not(.eyebrow) { max-width: 39rem; color: #314b56; }
+.pipeline { display: flex; gap: .55rem; align-items: center; color: var(--accent); font-size: .8rem; font-weight: 700; }
+.pipeline span:not([aria-hidden]) { border: 1px solid var(--border); background: #f7fcfa; padding: .15rem .65rem; border-radius: .35rem; }
+.panel { background: white; border: 1px solid var(--border); border-radius: 1rem; padding: clamp(1rem, 4vw, 1.6rem); margin-top: 1rem; }
+h2, h3 { margin: 0; line-height: 1.25; }
+#status, footer { color: #3e5863; font-size: .9rem; }
+textarea { display: block; width: 100%; min-height: 5rem; resize: vertical; font: inherit; border: 1px solid #6c9890; border-radius: .55rem; padding: .7rem; }
+.controls, .examples { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; }
+.controls { justify-content: space-between; margin-top: .75rem; }
+button { font: inherit; cursor: pointer; border: 1px solid var(--border); padding: .35rem .7rem; border-radius: .4rem; }
+.example { color: var(--accent); background: #f5faf8; }
+.ask { color: white; background: var(--accent); border-color: var(--accent); font-weight: 650; }
+.ask:disabled { opacity: .65; cursor: wait; }
+#citations { padding-left: 1.6rem; margin-bottom: 0; }
+#citations p { margin: .15rem 0 .65rem; }
+footer { margin-top: auto; border-top: 1px solid var(--border); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
