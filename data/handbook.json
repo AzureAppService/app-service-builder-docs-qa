@@ -1,0 +1,27 @@
+[
+  {
+    "id": "returns",
+    "title": "Returns and refunds",
+    "content": "Northstar Field Kit accepts returns of standard kits within 30 calendar days of delivery. Use the original order number to request a return label from support. A refund is issued to the original payment method within 5 business days after inspection. Custom-engraved kits are not returnable unless defective."
+  },
+  {
+    "id": "calibration",
+    "title": "Compass calibration",
+    "content": "Calibrate the Trail Compass outdoors away from vehicles and large metal objects. Hold it level and rotate it slowly twice. The status light turns green when calibration is complete. Recalibrate after replacing the battery or when the status light flashes amber."
+  },
+  {
+    "id": "battery",
+    "title": "Battery and charging",
+    "content": "The Beacon Lantern charges over USB-C at 5 volts. A full charge takes about 3 hours. The green charging light turns off when the battery is full. Do not charge the lantern when the connector is wet."
+  },
+  {
+    "id": "shipping",
+    "title": "Shipping and tracking",
+    "content": "Orders placed before noon Pacific time normally ship the next business day. Standard delivery takes 3 to 5 business days after dispatch. The dispatch email includes a tracking number."
+  },
+  {
+    "id": "warranty",
+    "title": "Limited warranty",
+    "content": "Northstar Field Kit covers manufacturing defects for 12 months from purchase. Damage from misuse, wear, or unauthorized repairs is excluded. To request a warranty review, send a photo of the issue and provide your order number."
+  }
+]
