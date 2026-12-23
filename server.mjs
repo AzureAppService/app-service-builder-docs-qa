@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { DefaultAzureCredential } from '@azure/identity';
 import { SearchClient } from '@azure/search-documents';
 import { answerQuestion } from './qa.mjs';
+import { modelRequest } from './model-request.mjs';
 
 const settings = process.env;
 const configured = ['AZURE_SEARCH_ENDPOINT', 'AZURE_SEARCH_INDEX', 'AZURE_OPENAI_ENDPOINT', 'AZURE_OPENAI_DEPLOYMENT']
@@ -40,10 +41,7 @@ async function complete(messages) {
   const response = await fetch(url, {
     method: 'POST',
     headers: { authorization: `Bearer ${token.token}`, 'content-type': 'application/json' },
-    body: JSON.stringify({
-      model: settings.AZURE_OPENAI_DEPLOYMENT, messages,
-      response_format: { type: 'json_object' }, max_completion_tokens: 300, temperature: 0,
-    }),
+    body: JSON.stringify(modelRequest(settings.AZURE_OPENAI_DEPLOYMENT, messages)),
     signal,
   });
   if (!response.ok) throw new Error(`Model request failed (${response.status}).`);
